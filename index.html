@@ -3,21 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weatherby Lake Snow Shoveling</title>
-<meta name="description" content="Send a photo of your snow, get a price by email.">
+<title>All Season Help</title>
+<meta name="description" content="Snow blowing, leaf raking, mowing and power washing. Send a photo of the job and get a price by email.">
+<link rel="canonical" href="https://ssjackman.github.io/snow-shoveling/">
+<link rel="icon" href="icon.svg">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="All Season Help">
 <meta property="og:url" content="https://ssjackman.github.io/snow-shoveling/">
-<meta property="og:title" content="Weatherby Lake Snow Shoveling">
-<meta property="og:description" content="Send a photo of your snow, get a price by email.">
-<meta property="og:image" content="https://ssjackman.github.io/snow-shoveling/share-picture.jpg">
-<meta property="og:image:alt" content="House with a snow-covered driveway">
+<meta property="og:title" content="All Season Help">
+<meta property="og:description" content="Snow blowing, leaf raking, mowing and power washing. Send a photo of the job and get a price by email.">
+<meta property="og:image" content="https://ssjackman.github.io/snow-shoveling/four-seasons.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A red house with winter, spring, summer and fall around it">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="share-picture.svg">
-<style>body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:24px;padding:24px;box-sizing:border-box;background:#1553b7;font:bold 20px Arial,sans-serif}img{width:100%;max-width:640px}a{background:#fff;color:#1553b7;padding:16px 28px;border-radius:12px;text-decoration:none}</style>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#14222f;font:17px/1.5 Lexend,'Trebuchet MS',sans-serif}
+header{background:#1553b7;color:#fff;padding:16px 20px;font-weight:700;font-size:21px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 48px;display:flex;flex-direction:column;gap:20px}
+img{display:block;width:100%;height:auto;border-radius:14px}
+h1{margin:0;font-size:clamp(28px,5.5vw,40px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+li{padding:8px 16px;border-radius:22px;background:#e4eefa;color:#0e3f90;font-weight:500}
+a.go{display:block;padding:16px 24px;border-radius:10px;background:#c92f17;color:#fff;font-weight:600;font-size:19px;text-align:center;text-decoration:none}
+a.go:focus-visible{outline:3px solid #14222f;outline-offset:2px}
+.muted{color:#4b5b6b;font-size:15px}
+</style>
 </head>
 <body>
-<img src="share-picture.svg" alt="Weatherby Lake Snow Shoveling">
-<a id="go" href="https://script.google.com/macros/s/AKfycbzg28j4Lb-gNYJI2BXlE1bTCFsTWLqWa92zrBqifj9liWB_nSmMQaAYUZEATZOrWPUj_Q/exec">Get a price</a>
+<header>All Season Help</header>
+<main>
+<img src="four-seasons.png" width="1200" height="630" alt="A red house with winter, spring, summer and fall around it">
+<h1>Outdoor help for every season</h1>
+<ul><li>Snow blowing</li><li>Leaf raking</li><li>Mowing</li><li>Power washing</li></ul>
+<a class="go" id="go" href="https://script.google.com/macros/s/AKfycbzg28j4Lb-gNYJI2BXlE1bTCFsTWLqWa92zrBqifj9liWB_nSmMQaAYUZEATZOrWPUj_Q/exec">Get a price</a>
+<p class="muted">Send a photo of the job. We’ll email you a price and a finish time.</p>
+</main>
 <script>
 // customers go straight to the app; link-preview robots stay here and read the picture
 if (!/bot|crawl|spider|preview|facebookexternalhit|whatsapp|slack/i.test(navigator.userAgent)) location.replace(document.getElementById("go").href);
